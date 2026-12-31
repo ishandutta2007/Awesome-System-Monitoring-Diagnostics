@@ -47,37 +47,37 @@ The global system monitoring and IT infrastructure observability market is value
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub_Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   **Real-time infrastructure monitoring with per-second granularity**—auto-discovers services and generates dashboards without configuration [citation:11]. **Strengths**: per-second dashboards make short-lived CPU, disk, memory, and process behavior easier to see than coarse polling intervals [citation:11]. **Best for**: operators needing immediate, high-resolution host visibility during incidents or wanting a low-configuration layer alongside an existing monitoring estate [citation:11].
 
-- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   **Open-source observability and visualization platform**—queries, visualizes, and alerts on metrics, logs, and traces from Prometheus, Zabbix, InfluxDB, and dozens of data sources. **Best for**: unified dashboards and alerting across heterogeneous monitoring backends.
 
-- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub_Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   **Self-hosted uptime and service monitoring tool**—monitors HTTP(s), TCP, Ping, DNS, and Docker containers with a reactive UI and 90+ notification integrations. **Best for**: lightweight, self-hosted availability monitoring and status pages.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   **Cloud-native metrics-first monitoring engine**—scrapes HTTP endpoints with PromQL querying and Alertmanager; longer retention and global querying pair with Thanos, Mimir, or VictoriaMetrics [citation:11]. **Best for**: Kubernetes and microservices environments where dynamic workloads change constantly.
 
-- **[Glances](https://github.com/nicolargo/glances)** [![GitHub stars](https://img.shields.io/github/stars/nicolargo/glances?style=social&color=white)](https://github.com/nicolargo/glances/stargazers)  
+- **[Glances](https://github.com/nicolargo/glances)** [![GitHub_Stars](https://img.shields.io/github/stars/nicolargo/glances?style=social&color=white)](https://github.com/nicolargo/glances/stargazers)  
   **Cross-platform system monitoring tool written in Python**—provides a curses-based CLI, Web UI, and REST/XML-RPC API for CPU, memory, disk I/O, network, and container stats. **Best for**: quick single-host diagnostics and lightweight remote monitoring.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   **High-performance time-series database**—serves as a drop-in long-term storage backend for Prometheus with significantly lower RAM and disk overhead [citation:11]. **Best for**: teams needing Prometheus compatibility at scale.
 
-- **[Beszel](https://github.com/henrygd/beszel)** [![GitHub stars](https://img.shields.io/github/stars/henrygd/beszel?style=social&color=white)](https://github.com/henrygd/beszel/stargazers)  
+- **[Beszel](https://github.com/henrygd/beszel)** [![GitHub_Stars](https://img.shields.io/github/stars/henrygd/beszel?style=social&color=white)](https://github.com/henrygd/beszel/stargazers)  
   **Lightweight server monitoring hub**—tracks historical CPU, memory, disk, network, and Docker container metrics with configurable alerts and OAuth/OIDC support. **Best for**: homelabs and small-to-medium server fleets wanting minimal resource overhead.
 
-- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
+- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub_Stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
   **All-in-one open-source monitoring platform**—**AGPLv3 since version 7.0**, no feature held back for a paid edition [citation:11]. **Zabbix 8.0 LTS** adds **native OpenTelemetry APM support** stored in a **ClickHouse history backend** [citation:7]. **Collection**: agents (push/pull), SNMP, JMX, IPMI, ODBC, agentless checks [citation:11]. **Best for**: traditional IT fleets—servers, network devices, VMs—needing first-class SNMP, IPMI, and template-driven configuration.
 
-- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
+- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub_Stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
   **SNMP-first network device monitoring**—combines device discovery, inventory, polling, and network-focused dashboards [citation:11]. **Best for**: organizations where switches, routers, firewalls, and wireless controllers are the center of the monitoring estate [citation:11].
 
-- **[Checkmk](https://github.com/Checkmk/checkmk)** [![GitHub stars](https://img.shields.io/github/stars/Checkmk/checkmk?style=social&color=white)](https://github.com/Checkmk/checkmk/stargazers)  
+- **[Checkmk](https://github.com/Checkmk/checkmk)** [![GitHub_Stars](https://img.shields.io/github/stars/Checkmk/checkmk?style=social&color=white)](https://github.com/Checkmk/checkmk/stargazers)  
   **Nagios-compatible engine with automatic discovery**—Community edition supports small-to-medium infrastructures with agent-based and SNMP checks [citation:11]. **Best for**: teams wanting automatic service discovery without full enterprise monitoring overhead.
 
-- **[Nagios Core](https://github.com/NagiosEnterprises/nagioscore)** [![GitHub stars](https://img.shields.io/github/stars/NagiosEnterprises/nagioscore?style=social&color=white)](https://github.com/NagiosEnterprises/nagioscore/stargazers)  
+- **[Nagios Core](https://github.com/NagiosEnterprises/nagioscore)** [![GitHub_Stars](https://img.shields.io/github/stars/NagiosEnterprises/nagioscore?style=social&color=white)](https://github.com/NagiosEnterprises/nagioscore/stargazers)  
   **Veteran open-source monitoring system**—**100% free under GPL v2**, downloaded millions of times since 2002 [citation:8]. **Coverage**: servers, network devices, websites, services, and custom metrics via thousands of community plugins [citation:8]. **Best for**: technical teams comfortable with CLI and text-based config files wanting complete control and zero licensing costs [citation:8].
 
 **Frameworks for building custom systems**: For **all-in-one infrastructure monitoring with first-class SNMP/IPMI and native OpenTelemetry APM**, **Zabbix 8.0 LTS** provides agents, templates, discovery, HA, and ClickHouse-backed OTLP storage [citation:7][citation:11]. For **cloud-native Kubernetes and microservices**, **Prometheus + Grafana** delivers pull-based metrics with PromQL—paired with **VictoriaMetrics** for long-term retention [citation:11]. For **per-second real-time host visibility with zero configuration**, **Netdata** auto-generates dashboards [citation:11]. For **SNMP-first network device monitoring**, **LibreNMS** combines discovery, inventory, and polling [citation:11]. For **legacy Nagios plugin investments**, **Nagios Core** remains the classic check-based engine—accepting text-based configuration and community-only support [citation:8]. **No open-source project matches Dynatrace's Davis AI root-cause analysis**, **Datadog's Watchdog**, or **New Relic's AIOps**—those are commercial AI capabilities [citation:3][citation:4].
