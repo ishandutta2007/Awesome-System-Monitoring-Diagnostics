@@ -1,6 +1,6 @@
 # Awesome-System-Monitoring-Diagnostics
 
-# Top System Monitoring & Diagnostics Ecosystem
+## Top System Monitoring & Diagnostics Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Host Metrics, Infrastructure Health & Self-Hosted Monitoring Platforms*  
